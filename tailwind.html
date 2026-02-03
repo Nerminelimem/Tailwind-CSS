@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-white shadow-md p-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold">My Name</h1>
+    <nav class="space-x-4">
+      <a href="#" class="text-gray-600 hover:text-blue-500">Home</a>
+      <a href="#projects" class="text-gray-600 hover:text-blue-500">Projects</a>
+      <a href="#contact" class="text-gray-600 hover:text-blue-500">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-blue-500 text-white text-center py-20">
+    <h2 class="text-3xl font-bold mb-4">Hello, I'm a Beginner Web Developer</h2>
+    <p class="text-lg">I am learning Tailwind CSS step by step 😊</p>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="p-8">
+    <h3 class="text-2xl font-bold text-center mb-6">My Skills</h3>
+    <div class="flex flex-wrap justify-center gap-4">
+      <span class="bg-white px-4 py-2 rounded shadow">HTML</span>
+      <span class="bg-white px-4 py-2 rounded shadow">CSS</span>
+      <span class="bg-white px-4 py-2 rounded shadow">Tailwind CSS</span>
+      <span class="bg-white px-4 py-2 rounded shadow">JavaScript</span>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="bg-gray-200 p-8">
+    <h3 class="text-2xl font-bold text-center mb-6">My Projects</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white rounded shadow p-4">
+        <img src="https://businessmap.io/wp-content/uploads/website-images/strategic-execution/project_management_process_stages.png" class="mb-4 rounded" />
+        <h4 class="font-bold">Project One</h4>
+        <p class="text-sm">This is my first project.</p>
+      </div>
+      <div class="bg-white rounded shadow p-4">
+        <img src="https://www.projectmanager.com/wp-content/uploads/2022/07/Gantt-Light-Mode-Timeline-Focus.jpg" class="mb-4 rounded" />
+        <h4 class="font-bold">Project Two</h4>
+        <p class="text-sm">This is my second project.</p>
+      </div>
+      <div class="bg-white rounded shadow p-4">
+        <img src="https://projectriskcoach.com/wp-content/uploads/2022/11/project-risk-management-roles-1.jpg" class="mb-4 rounded" />
+        <h4 class="font-bold">Project Three</h4>
+        <p class="text-sm">This is my third project.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact" class="p-8">
+    <h3 class="text-2xl font-bold text-center mb-6">Contact Me</h3>
+    <form class="max-w-md mx-auto bg-white p-6 rounded shadow space-y-4">
+      <input type="text" placeholder="Your Name" class="w-full border p-2 rounded" />
+      <input type="email" placeholder="Your Email" class="w-full border p-2 rounded" />
+      <textarea placeholder="Your Message" class="w-full border p-2 rounded"></textarea>
+      <button class="bg-blue-500 text-white px-4 py-2 rounded w-full">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center p-4">
+    <p>© 2026 My Portfolio</p>
+    <div class="flex justify-center gap-4 mt-2">
+      <span>🌐</span>
+      <span>💼</span>
+      <span>📧</span>
+    </div>
+  </footer>
+
+</body>
+</html>
